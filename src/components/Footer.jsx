@@ -85,7 +85,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10 py-5 text-center text-xs text-slate-400">
-        &copy; {new Date().getFullYear()} {COMPANY.name}. Seluruh hak cipta dilindungi.
+        &copy; {new Date().getFullYear()} <a href="https://syrrfff.my.id" className="hover:text-aqua-400" target="_blank" rel="noreferrer"> syrrfff.my.id</a>. Seluruh hak cipta dilindungi.
       </div>
     </footer>
   )
